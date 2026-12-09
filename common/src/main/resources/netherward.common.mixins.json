@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.elifian.netherward.common.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "damnation.ServerPlayerMixin",
+    "gate.ServerPlayerMixin",
+    "item.ItemStackMixin"
+  ],
+  "client": [
+    "damnation.client.CameraMixin",
+    "damnation.client.PlayerRendererMixin",
+    "hud.client.GuiMixin",
+    "render.client.MinecraftMixin",
+    "tooltip.client.AbstractContainerScreenMixin",
+    "tooltip.client.ClientTextTooltipAccessor",
+    "tooltip.client.GuiGraphicsMixin",
+    "tooltip.client.ItemStackMixin",
+    "tooltip.client.TooltipRenderUtilMixin",
+    "transition.client.LevelRendererMixin",
+    "transition.client.LoadingScreenMixin",
+    "transition.client.LocalPlayerMixin",
+    "transition.client.MinecraftMixin",
+    "transition.client.SoundEngineAccessor",
+    "transition.client.SoundManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

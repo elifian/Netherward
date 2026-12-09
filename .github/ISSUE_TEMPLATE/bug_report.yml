@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in Netherward does not work or the game crashes.
+labels: [bug]
+body:
+  - type: dropdown
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      options:
+        - 1.21.1
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      options:
+        - NeoForge
+        - Fabric
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod version
+      description: From the jar name, e.g. 1.0.1.
+    validations:
+      required: true
+  - type: dropdown
+    id: side
+    attributes:
+      label: Where
+      options:
+        - Singleplayer
+        - "Multiplayer: dedicated server"
+        - "Multiplayer: LAN world"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Link to latest.log or the crash report on mclo.gs or a gist.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Portal, teleport, tooltip, shader and accessory mods matter most.

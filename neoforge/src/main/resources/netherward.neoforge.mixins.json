@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.elifian.netherward.neoforge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TooltipRenderUtilNeoForgeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

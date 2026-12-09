@@ -1,0 +1,22 @@
+{
+  "vertex": "netherward:hell_spread",
+  "fragment": "netherward:hell_spread",
+  "samplers": [
+    { "name": "DiffuseSampler" },
+    { "name": "DepthSampler" },
+    { "name": "Sampler0" },
+    { "name": "GlimpseData" }
+  ],
+  "uniforms": [
+    { "name": "InvViewProj", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ViewProj", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "CameraBlock", "type": "float", "count": 3, "values": [0, 0, 0] },
+    { "name": "CameraFract", "type": "float", "count": 3, "values": [0, 0, 0] },
+    { "name": "GlimpseOrigin", "type": "float", "count": 3, "values": [0, 0, 0] },
+    { "name": "RootRel", "type": "float", "count": 3, "values": [0, 0, 0] },
+    { "name": "Radius", "type": "float", "count": 1, "values": [0] },
+    { "name": "Time", "type": "float", "count": 1, "values": [0] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [0] },
+    { "name": "VoidColor", "type": "float", "count": 3, "values": [0, 0, 0] }
+  ]
+}

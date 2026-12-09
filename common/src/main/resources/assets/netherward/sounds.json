@@ -1,0 +1,17 @@
+{
+  "gate_sealed": {
+    "sounds": [
+      "netherward:hell_soul"
+    ]
+  },
+  "hell_portal": {
+    "sounds": [
+      "netherward:hell_portal"
+    ]
+  },
+  "hell_travel": {
+    "sounds": [
+      "netherward:hell_travel"
+    ]
+  }
+}

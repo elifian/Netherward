@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest something for Netherward.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What should the mod do, and in what situation would you use it?
+    validations:
+      required: true
