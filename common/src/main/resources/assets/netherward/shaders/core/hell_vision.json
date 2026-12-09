@@ -1,0 +1,18 @@
+{
+  "vertex": "netherward:hell_vision",
+  "fragment": "netherward:hell_vision",
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "GuiSize", "type": "float", "count": 2, "values": [1, 1] },
+    { "name": "Time", "type": "float", "count": 1, "values": [0] },
+    { "name": "Strength", "type": "float", "count": 1, "values": [0] },
+    { "name": "Cover", "type": "float", "count": 1, "values": [0] },
+    { "name": "Flash", "type": "float", "count": 1, "values": [0] },
+    { "name": "Heartbeat", "type": "float", "count": 1, "values": [0] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [0] },
+    { "name": "Sigil", "type": "float", "count": 4, "values": [0, 0, 1, 0] },
+    { "name": "Pass", "type": "float", "count": 1, "values": [0] }
+  ]
+}

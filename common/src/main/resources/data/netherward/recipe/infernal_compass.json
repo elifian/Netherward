@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {"item": "netherward:black_rim"},
+    {"item": "netherward:bone_needle"},
+    {"item": "netherward:blood_stone"},
+    {"item": "netherward:soul_seal"}
+  ],
+  "result": {
+    "id": "netherward:infernal_compass",
+    "count": 1
+  }
+}

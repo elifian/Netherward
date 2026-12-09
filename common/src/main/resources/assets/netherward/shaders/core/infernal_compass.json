@@ -1,0 +1,21 @@
+{
+  "vertex": "netherward:infernal_compass",
+  "fragment": "netherward:infernal_compass",
+  "samplers": [
+    { "name": "RuneSampler" },
+    { "name": "DecodedSampler" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ColorModulator", "type": "float", "count": 4, "values": [1, 1, 1, 1] },
+    { "name": "Time", "type": "float", "count": 1, "values": [0] },
+    { "name": "Progress", "type": "float", "count": 1, "values": [0] },
+    { "name": "TexelSize", "type": "float", "count": 2, "values": [0.01, 0.05] },
+    { "name": "ShadowOffset", "type": "float", "count": 2, "values": [0.01, 0.05] },
+    { "name": "DistortionStrength", "type": "float", "count": 1, "values": [1] },
+    { "name": "GlowIntensity", "type": "float", "count": 1, "values": [1] },
+    { "name": "DissolveWidth", "type": "float", "count": 1, "values": [0.1] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [0] }
+  ]
+}

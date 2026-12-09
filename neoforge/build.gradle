@@ -1,0 +1,56 @@
+apply plugin: 'net.neoforged.moddev'
+
+def mc = project.minecraft_version
+
+neoForge {
+    version = project.neoforge_version
+
+    parchment {
+        minecraftVersion = project.parchment_minecraft_version
+        mappingsVersion = project.parchment_mappings_version
+    }
+
+    runs {
+        client {
+            client()
+            gameDirectory = rootProject.file("run/neoforge-${mc}")
+        }
+        server {
+            server()
+            gameDirectory = rootProject.file("run/neoforge-server-${mc}")
+        }
+    }
+
+    mods {
+        netherward {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    compileOnly files(rootProject.file('libs/curios-neoforge-9.5.1+1.21.1.jar'))
+    jarJar(implementation('io.github.llamalad7:mixinextras-neoforge:0.4.1'))
+}
+
+tasks.register('installCompatMods', Sync) {
+    from(fileTree(rootProject.file('libs'))) {
+        include '*-neoforge-*.jar'
+    }
+    into rootProject.file("run/neoforge-${mc}/mods")
+}
+
+tasks.named('jar') {
+    destinationDirectory = rootProject.layout.buildDirectory.dir("libs/neoforge")
+}
+
+tasks.matching { it.name == 'runClient' }.configureEach {
+    dependsOn 'installCompatMods'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: inputs.properties.version
+    }
+}

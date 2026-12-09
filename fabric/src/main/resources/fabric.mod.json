@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "netherward",
+  "version": "${version}",
+  "name": "Netherward",
+  "description": "A relic compass that grants passage to the Nether and points to the last portal used.",
+  "icon": "icon.png",
+  "authors": [
+    "Elifian"
+  ],
+  "contributors": [
+    "Pelemeshek - art and assets"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "environment": "*",
+  "accessWidener": "netherward.accesswidener",
+  "entrypoints": {
+    "main": [
+      "dev.elifian.netherward.fabric.NetherwardFabric"
+    ],
+    "client": [
+      "dev.elifian.netherward.fabric.NetherwardFabricClient"
+    ]
+  },
+  "mixins": [
+    "netherward.common.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "accessories": ">=1.1.0-beta.43"
+  }
+}

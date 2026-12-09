@@ -1,0 +1,16 @@
+{
+  "frames": [
+    {
+      "id": "netherward_infernal_compass",
+      "items": [
+        "netherward:infernal_compass",
+        "netherward:black_rim",
+        "netherward:bone_needle",
+        "netherward:blood_stone",
+        "netherward:soul_seal"
+      ],
+      "disableTooltip": true,
+      "priority": 1000
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "netherward:item/infernal_compass/infernal_compass_31"
+    }
+}
