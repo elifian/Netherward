@@ -1,0 +1,61 @@
+{
+  "name": {
+    "en": "Netherward",
+    "ru": "Netherward"
+  },
+  "modId": "netherward",
+  "icon": "icon.png",
+  "repo": {
+    "owner": "elifian",
+    "name": "Netherward",
+    "branch": "main"
+  },
+  "source": "en_us",
+  "compareDefault": "ru_ru",
+  "workFolder": "netherward_translation",
+  "titleFont": "title",
+  "fonts": {
+    "title": {
+      "label": "Philosopher",
+      "file": "fonts/Philosopher-Bold.ttf"
+    }
+  },
+  "lang": {
+    "files": [
+      {
+        "path": "common/src/main/resources/assets/netherward/lang/{locale}.json",
+        "packPath": "assets/netherward/lang/{locale}.json"
+      }
+    ],
+    "fonts": [],
+    "groups": {
+      "item": {
+        "en": "Items",
+        "ru": "Предметы"
+      },
+      "message": {
+        "en": "Messages",
+        "ru": "Сообщения"
+      },
+      "commands": {
+        "en": "Commands",
+        "ru": "Команды"
+      }
+    }
+  },
+  "phraseLists": [],
+  "pack": {
+    "minFormat": 34,
+    "maxFormat": 104,
+    "description": "Netherward translation: {locale}",
+    "fileName": "Netherward {locale}.zip"
+  },
+  "package": {
+    "archive": "netherward-translation-kit",
+    "output": "../../build/translate-kit",
+    "icon": "../../common/src/main/resources/icon.png",
+    "fonts": {
+      "title": "https://github.com/google/fonts/raw/main/ofl/philosopher/Philosopher-Bold.ttf"
+    }
+  }
+}

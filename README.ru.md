@@ -88,7 +88,7 @@
 
 <img src="docs/page/images/docs_ru.png" alt="Документация"/>
 
-<h3>Все настройки, команды, таблицы добычи и теги для датапаков описаны в <a href="https://github.com/elifian/Netherward/wiki/Home-ru">вики</a>.
+<h3>Все настройки, команды, таблицы добычи и теги для датапаков описаны в <a href="https://github.com/elifian/Netherward/wiki/Home-ru">вики</a>. Хочешь Netherward на своём языке? В вики есть <a href="https://github.com/elifian/Netherward/wiki/Translating-ru">пошаговая инструкция</a> и готовый набор для перевода.
 
 </br>
 

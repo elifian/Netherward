@@ -88,7 +88,7 @@ Operators have <code>/netherward</code> (or <code>/nw</code>) <code>damn &lt;pla
 
 <img src="docs/page/images/docs.png" alt="Documentation"/>
 
-<h3>Every setting, the commands, loot tables and tags for data packs are in the <a href="https://github.com/elifian/Netherward/wiki/Home">wiki</a>.
+<h3>Every setting, the commands, loot tables and tags for data packs are in the <a href="https://github.com/elifian/Netherward/wiki/Home">wiki</a>. Want Netherward in your language? The wiki has a <a href="https://github.com/elifian/Netherward/wiki/Translating">step-by-step guide</a> and a ready kit for the translation.
 
 </br>
 
